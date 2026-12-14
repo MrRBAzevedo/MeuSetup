@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="principal.css">
+        <title>MeuSetup</title>
+        <link rel="icon" href="imagens/logo_reduzido.png" type="image/png">
+    </head>
+    <body>
+        <header>
+            <h1><a href="index.html" id="titulo"><img src="imagens/logo_MeuSetup.png" alt="Atalho para a página principal"></a></h1>
+            <nav>
+                <ol>
+                    <li class="submenu">
+                        <a href="computador.html">Computador</a>
+                        <ol>
+                            <li><a href="computador.html#componenteProcessador">Processador</a></li>
+                            <li><a href="">Placa de Vídeo</a></li>
+                            <li><a href="">Memória RAM</a></li>
+                            <li><a href="">Armazenamento</a></li>
+                            <li><a href="">Fonte</a></li>
+                            <li><a href="">Gabinete</a></li>
+                            <li><a href="">Refrigeração</a></li>
+                        </ol>
+                    </li>
+                    <li class="submenu">
+                        <a href="perifericos.html">Periféricos</a>
+                        <ol>
+                            <li><a href="">Monitor</a></li>
+                            <li><a href="">Teclado</a></li>
+                            <li><a href="">Mouse</a></li>
+                            <li><a href="">Mousepad</a></li>
+                            <li><a href="">Fone de ouvido</a></li>
+                        </ol>
+                    </li>
+                    <li>
+                        <a href="moveis.html">Móveis</a>
+                    </li>
+                    <li><a href="decoracao.html">Decoração</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ol>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h2>O que é o Meu Setup?</h2>
+                <div>
+                    <p>O <b>Meu Setup</b> é um site com diversas dicas e informações para auxiliar você a construir <b>seu próprio setup</b>! 
+                    Aqui, podem ser encontradas sugestões para diversos <b>perfis de usuário</b>, indo desde o público gamer até o estudantil
+                    e o profissional. Ao longo das páginas, serão tratados diversos pontos importantes para a construção de um verdadeiro
+                    setup, como o <a href="computador.html">computador</a>, os <a href="perifericos.html">periféricos</a>, os 
+                    <a href="moveis.html">móveis</a> e, até mesmo, algumas <a href="decoracao.html">decorações</a>!
+                    </p>
+                    <div id="imagensSetup">
+                        <figure>
+                            <img src="imagens/setup_gamer.png" alt="Foto de um setup gamer" id="imagemSetupGamer">
+                            <img src="imagens/setup_trabalho.png" alt="Foto de um setup para trabalho" id="imagemSetupTrabalho">
+                            <img src="imagens/setup_estudo.png" alt="Foto de um setup para estudar" id="imagemSetupEstudo">
+                        </figure>
+                        <button id="botaoSetupGamer">Gamer</button>
+                        <button id="botaoSetupTrabalho">Trabalho</button>
+                        <button id="botaoSetupEstudo">Estudo</button>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h2>Mas afinal, o que é um setup?</h2>
+                <div id="definicoes">
+                    <div>
+                        <h3>Conexão</h3>
+                        <img src="imagens/definicao_conexao.png" alt="Demonstração de conexão com imagem de humano configurando um roteador.">
+                        <p>O setup é o seu ponto de conexão com o <b>mundo digital</b>. Se de um lado dele está você, do outro estão programas,
+                        softwares e a Internet.</p>
+                    </div>
+                    <div>
+                        <h3>Necessidades</h3>
+                        <img src="imagens/definicao_necessidades.png" alt="Demosntração de como um setup pode atender a suas necessidades.">
+                        <p>O setup engloba um conjunto de ferramentas, tanto físicas como virtuais, para atender a suas <b>necessidades de uso</b>.</p>
+                    </div>
+                    <div>
+                        <h3>Conforto</h3>
+                        <img src="imagens/definicao_conforto.png" alt="Demostração de como um setup pode lhe trazer conforto.">
+                        <p>O setup é um espaço pensado para <b>lhe trazer conforto</b>, seja em momentos de concentração ou descanso.</p>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h2>
+                    Por que montar um setup?
+                </h2>
+                <div id="comparacao">
+                    <div id="comparacaoBotoes">
+                        <button id="botaoAntes">Antes</button>
+                        <button id="botaoDepois">Depois</button>
+                    </div>
+                    <div id="antes">
+                        <img src="imagens/comparacao_antes.png" alt="Imagem com setup desorganizado e bagunçado para ilustrar a importância de organização.">
+                        <p>
+                            Um ambiente sem planejamento pode apresentar problemas de <b>organização, praticidade e usabilidade</b>. 
+                            A disposição inadequada dos equipamentos, o excesso de cabos e o mau aproveitamento do espaço dificultam a realização 
+                            das atividades cotidianas, comprometendo o conforto, a concentração e a eficiência do usuário.
+                        </p>
+                    </div>
+                    <div id="depois">
+                        <p>
+                            Um setup bem planejado proporciona um ambiente mais <b>organizado, funcional e confortável</b>. A disposição estratégica dos 
+                            equipamentos e a escolha de elementos adequados às necessidades do usuário tornam as atividades cotidianas mais práticas, 
+                            melhoram a experiência de uso e contribuem para uma maior produtividade e eficiência.
+                        </p>
+                        <img src="imagens/comparacao_depois.png" alt="Imagem com setup organizado para demonstrar como a organização é importante.">
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>Desenvolvido por Renan e Davi.</p>
+        </footer>
+        <script src="principal.js"></script>
+    </body>
+</html>

@@ -1,0 +1,349 @@
+html {
+    scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body {
+    background-color: #E7E9ED;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+}
+
+header {
+    background-color: #253250;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem 8rem;
+}
+header a {
+    display: block;
+    color: white;
+    padding: 1rem;
+    text-decoration: none;
+    transition: color 0.4s ease;
+}
+header a:hover {
+    color: #EE935E;
+}
+header img {
+    width: 14rem;
+}
+header ol {
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+    font-size: 1.1rem;
+}
+header li {
+    background-color: #333f5c;
+    border-radius: 6px;
+    position: relative;
+}
+.submenu ol {
+    background-color: #333f5c;
+    visibility: hidden;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+    top: 2rem;
+    right: -1.6rem;
+    border-radius: 10px;
+    transition: top 0.6s ease;
+}
+.submenu:hover ol {
+    visibility: visible;
+    top: 3rem;
+}
+
+main {
+    background-color: #FFFFFF;
+    color: #253250;
+    max-width: 60rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 10px;
+}
+main h2 {
+    font-size: 2.1rem;
+}
+main p {
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
+main a {
+    color: #253250;
+    transition: color 0.4s ease;
+}
+main a:hover {
+    color: #EE935E;
+}
+main section {
+    margin: 1rem 0 3rem 0;
+}
+main section > div{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+
+}
+
+
+@keyframes Aparecer {
+    /* Dica do ChatGPT para criar animação para as imagens. */
+    from {
+        opacity: 0.6;
+    } to {
+        opacity: 1;
+    }
+}
+
+
+#imagensSetup {
+    width: 130rem;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 0;
+}
+#imagensSetup figure {
+    flex: 0 0 100%;
+}
+#imagensSetup img {
+    height: 16rem;
+    width: 100%;
+    display: none;
+    animation: Aparecer 0.4s ease;
+}
+#imagensSetup button {
+    flex: 1;
+    display: inline-block;
+    background-color: #333f5c;
+    color: white;
+    font-size: 1.1rem;
+    padding: 1rem 0;
+    border: 0;
+    transition: background-color 0.4s ease;
+}
+#imagensSetup button:hover {
+    background-color: #253250;
+}
+#imagensSetup #imagemSetupGamer {
+    display: block;
+}
+#imagensSetup #botaoSetupGamer {
+    background-color: #253250;
+}
+
+
+
+#definicoes {
+    margin-top: 3rem;
+    color: white;
+    justify-content: center;
+}
+#definicoes div {
+    height: 26rem;
+    width: 15rem;
+    background-color: #253250;
+    padding: 1.6rem 2rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    transition: transform 0.4s ease;
+}
+#definicoes div:hover {
+    transform: translateY(-0.5rem);
+}
+#definicoes h3 {
+    font-size: 1.5rem;
+}
+#definicoes img {
+    display: block;
+    width: 16rem;
+    height: 10rem;
+    border-radius: 10px;
+}
+
+#comparacao {
+    background-color: #253250;
+    margin-top: 2rem;
+    color: white;
+    gap: 0;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 10px;
+}
+#comparacao div {
+    display: flex;
+    align-items: center;
+}
+#comparacao button {
+    background-color: #333f5c;
+    color: white;
+    font-size: 1.4rem;
+    display: inline-block;
+    padding: 1rem;
+    width: 40rem;
+    border: none;
+    transition: background-color 0.4s ease;
+}
+#comparacao button:hover {
+    background-color: #253250;
+}
+#comparacao img {
+    width: 30rem;
+    height: 20rem;
+    border-radius: 10px;
+}
+#comparacao #botaoAntes {
+    background-color: #253250;
+}
+#comparacao #antes {
+    gap: 2rem;
+    padding: 2rem;
+    animation: Aparecer 0.3s ease;
+}
+#comparacao #depois {
+    display: none;
+    gap: 2rem;
+    padding: 2rem;
+    animation: Aparecer 0.3s ease;
+}
+
+#computadorInicial img {
+    border: 1px gray solid;
+    border-radius: 16px;
+    width: 30rem;
+}
+#computadorInicial div div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#botaoComponentes {
+    background-color: #333f5c;
+    border-radius: 10px;
+}
+#botaoComponentes a {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    text-decoration: none;
+    font-size: 1.4rem;
+    color: white;
+    width: 100%;
+    padding: 1.4rem;
+}
+#botaoComponentes img {
+    display: block;
+    width: 2rem;
+}
+
+#visualizacaoComponentes {
+    justify-content: center;
+    position: relative;
+}
+#visualizacaoComponentes img {
+    width: 40rem;
+}
+#visualizacaoComponentes a {
+    background-color: #333f5c;
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 1.2rem 1.5rem;
+    border: 3px solid gray;
+    border-radius: 2rem;
+    position: absolute;
+    transition: background-color 0.5s ease, padding 0.5s ease;
+}
+#visualizacaoComponentes a:hover {
+    padding: 1.3rem 1.6rem;
+    background-color: #EE935E;
+}
+#visualizacaoComponentes #botaoCpu {
+    left: 22.5rem;
+    top: 12.8rem;    
+}
+#visualizacaoComponentes #botaoPlacaVideo {
+    left: 20rem;
+    top: 19rem;    
+}
+#visualizacaoComponentes #botaoRam {
+    left: 27rem;
+    top: 12.8rem;    
+}
+#visualizacaoComponentes #botaoArmazenamento {
+    left: 26.6rem;
+    top: 29.6rem;    
+}
+#visualizacaoComponentes #botaoFonte {
+    left: 18rem;
+    top: 29rem;    
+}
+#visualizacaoComponentes #botaoGabinete {
+    left: 38rem;
+    top: 3rem;    
+}
+#visualizacaoComponentes #botaoRefrigeracao {
+    left: 40rem;
+    top: 16rem;    
+}
+
+.componente {
+    border-top: 2px solid #253250;
+}
+.componente div {
+    margin: 1rem 0;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.componente div div {
+    flex-direction: column;
+}
+.componente h3 {
+    margin: 1rem 0;
+    font-size: 1.6rem;
+}
+.componente img {
+    width: 20rem;
+    border: 1px solid gray;
+    border-radius: 16px;
+}
+.componente a {
+    color: white;
+    background-color: #333f5c;
+    text-decoration: none;
+    padding: 1rem 4rem;
+    border-radius: 10px;
+    transition: background-color 0.5s ease, padding 0.5s ease;
+}
+.componente a:hover {
+    color: white;
+    background-color: #253250;
+    padding: 1rem 4.3rem;
+}
+
+
+footer {
+    background-image: url(imagens/footer_background.png);
+    background-size: cover;
+    margin-top: auto;
+    /* Utilizado para mandar o footer para o final da página */
+    color: white;
+    padding: 3rem;
+    text-align: center;
+}
