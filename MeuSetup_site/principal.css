@@ -352,7 +352,7 @@ main section > div{
 }
 #contato label {
     font-size: 1.2rem;
-    margin-bottom: 0.4rem;
+    margin: 0.4rem 0 0.4rem 0;
 }
 #contato input {
     display: inline-block;
@@ -388,6 +388,41 @@ main section > div{
     background-color: #253250;
 }
 
+#perifericos img {
+    width: 24rem;
+    border-radius: 10px;
+}
+#perifericos h2 {
+    margin-bottom: 1rem;
+}
+#perifericos div div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#perifericos table {
+    width: 60rem;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    /* Diga do Chat para permitir o arredondamento dos cantos. */
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid #253250;
+
+}
+#perifericos tr:nth-child(odd) {
+    background-color: #E7E9ED;
+}
+#perifericos th {
+    padding: 1.2rem 1rem;
+    background-color: #253250;
+    color: white;
+}
+#perifericos td {
+    padding: 1.2rem 1rem;
+}
 
 footer {
     background-image: url(imagens/footer_background.png);
