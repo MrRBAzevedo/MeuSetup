@@ -65,7 +65,7 @@ header li {
 main {
     background-color: #FFFFFF;
     color: #253250;
-    max-width: 60rem;
+    width: 60rem;
     margin: 2rem auto;
     padding: 2rem;
     border-radius: 10px;
@@ -336,16 +336,58 @@ main section > div{
     background-color: #253250;
     padding: 1rem 4.3rem;
 }
-
+ 
 #contato h2 {
     padding: 0.5rem 0;
     margin: 0.5rem 0;
-    /* border-bottom: 2px solid #EE935E; */
     background-image: linear-gradient(to right, #EE935E 50%, transparent 50%);
     background-position: bottom left;
     background-size: 50% 2px;
     background-repeat: no-repeat;
 }
+#contato form {
+    display: flex;
+    flex-direction: column;
+    margin: 1rem 0;
+}
+#contato label {
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+}
+#contato input {
+    display: inline-block;
+    min-width: 26rem;
+    font-size: 1.2rem;
+    padding: 0.4rem;
+    border-radius: 6px;
+    border: 1px solid #474b53;
+}
+#contato textarea {
+    font-size: 1.2rem;
+    padding: 0.4rem;
+    border-radius: 6px;
+    border: 1px solid #474b53;
+}
+#contato div {
+    display: flex;
+    justify-content: space-between;
+}
+#contato div div {
+    flex-direction: column;
+    margin: 0.6rem 0;
+}
+#contato #contatoEnviar {
+    color: white;
+    background-color: #333f5c;
+    border: none;
+    padding: 0.6rem 0;
+    margin: 1rem 0 0 0;
+    transition: background-color 0.4s ease;
+}
+#contato #contatoEnviar:hover {
+    background-color: #253250;
+}
+
 
 footer {
     background-image: url(imagens/footer_background.png);

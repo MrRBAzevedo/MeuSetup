@@ -54,7 +54,3 @@ será executada automaticamente e o seu retorno será utilizado no evento de "cl
 botaoAntes.addEventListener("click", () => Comparacao("antes"));
 botaoDepois.addEventListener("click", () => Comparacao("depois"));
 
-
-
-
-
